@@ -1,0 +1,6 @@
+{
+  "diskEncryptionRequired": true,
+  "screenLockTimeoutMinutes": 5,
+  "osPatchWindowDays": 14,
+  "mdmAgent": "required",
+  "refreshCycleYears": 3
